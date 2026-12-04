@@ -7,7 +7,7 @@ def subtract(a: float, b: float) -> float:
     return a - b
 
 # Multiplication of two numbers
-def multiply(a: float, b: float) -> float:
+def multiply(a: float, b: float) -> float
     return a * b
 
 # Division of two numbers
